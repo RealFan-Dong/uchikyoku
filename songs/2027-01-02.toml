@@ -1,0 +1,505 @@
+# UTF-8 · 取消字段前的 # 并填写。未判断的字段保持注释。编号对应 new.txt。
+
+# 01 · TV とある科学の超電磁砲 OP 1
+[[song]]
+title = "only my railgun"
+artist = "fripSide"
+# version = ""
+project = "とある科学の超電磁砲"
+bpm = 142.97
+category = ["アニメ", "OP"]
+style = ["ヲタ芸"]
+standard = ["ヲタ芸"]
+tags = ["とあるシリーズ"]
+# note = ""
+source = "rekordbox / new.txt #1"
+
+# 02 + 05 · G / 04:50 与 Gm / GM ラムネーション! OP
+[[song]]
+title = "N.O.S"
+artist = "nao"
+# version = ""
+project = "ラムネーション！"
+bpm = 154.00
+category = ["ゲーム", "エロゲ", "OP"]
+style = ["ヲタ芸"]
+standard = ["ヲタ芸"]
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #2, #5"
+
+# 03 
+[[song]]
+title = "いけないボーダーライン"
+artist = "ワルキューレ"
+version = "album version"
+project = "マクロスΔ"
+bpm = 160.99
+category = ["アニメ", "挿入歌"]
+style = ["特殊打ち"]
+standard = ["特殊打ち"]
+tags = ["デルタスネーク"]
+# note = ""
+source = "rekordbox / new.txt #3"
+
+# 04 · WA 超かぐや姫! ED
+[[song]]
+title = "ray"
+artist = "かぐや(cv.夏吉ゆうこ), 月見ヤチヨ(cv.早見沙織) & 超かぐや姫！"
+version = "超かぐや姫！ Version"
+project = "超かぐや姫！"
+bpm = 132.00
+category = ["アニメ", "ED"]
+style = ["関東打ち"]
+# standard = []
+tags = ["関東打ち"]
+# note = ""
+source = "rekordbox / new.txt #4"
+
+# 06 
+[[song]]
+title = "ド!ド!ド!"
+artist = "みらくらぱーく!"
+# version = ""
+project = "Link！Like！ラブライブ！"
+bpm = 197.00
+category = ["ゲーム", "キャラソン"]
+style = ["特殊打ち"]
+standard = ["特殊打ち"]
+tags = ["ラブライブ！", "蓮ノ空", "滋賀スネーク"]
+# note = ""
+source = "rekordbox / new.txt #6"
+
+# 07 · TV THE iDOLM@STER IN
+[[song]]
+title = "自分REST@RT"
+artist = "天海春香、星井美希、如月千早、高槻やよい、萩原雪歩、菊地真、双海真美、四条貴音、我那覇響"
+version = "M@STER VERSION"
+project = "アイドルマスター"
+bpm = 171.00
+category = ["アニメ", "キャラソン", "挿入歌"]
+style = ["ヲタ芸"]
+standard = ["ヲタ芸"]
+tags = ["アイマス", "アマテラス"]
+# note = ""
+source = "rekordbox / new.txt #7"
+
+# 08 · TV アイドルマスター シンデレラガールズ ED
+[[song]]
+title = "Nation Blue"
+artist = "渋谷凛、高垣楓、神崎蘭子、多田李衣菜、新田美波"
+# version = ""
+project = "アイドルマスター シンデレラガールズ"
+bpm = 157.00
+category = ["アニメ", "キャラソン", "ED"]
+style = ["ヲタ芸"]
+standard = ["ヲタ芸"]
+tags = ["アイマス", "デレマス"]
+# note = ""
+source = "rekordbox / new.txt #8"
+
+# 09 · GM シンデレラガールズ スターライトステージ IN
+[[song]]
+title = "ガールズ・イン・ザ・フロンティア"
+artist = "渋谷凛、早坂美玲、木村夏樹、小日向美穂、塩見周子"
+version = "M@STER VERSION"
+project = "アイドルマスター シンデレラガールズ スターライトステージ"
+bpm = 145.00
+category = ["ゲーム", "キャラソン", "挿入歌"]
+style = ["ヲタ芸"]
+standard = ["ヲタ芸"]
+tags = ["アイマス", "デレマス", "合唱"]
+# note = ""
+source = "rekordbox / new.txt #9"
+
+# 10 · TV ロウきゅーぶ! OP
+[[song]]
+title = "SHOOT!"
+artist = "RO-KYU-BU!"
+# version = ""
+project = "ロウきゅーぶ！"
+bpm = 141.00
+category = ["アニメ", "OP"]
+style = ["ヲタ芸"]
+# standard = []
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #10"
+
+# 11 · TV 機動戦士ガンダムSEED DESTINY IN
+[[song]]
+title = "EMOTION"
+artist = "ミーア・キャンベル(田中理恵)"
+# version = ""
+project = "機動戦士ガンダムSEED DESTINY"
+bpm = 155.00
+category = ["アニメ", "キャラソン", "挿入歌"]
+style = ["ヲタ芸"]
+# standard = []
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #11"
+
+# 12 · GM ラブライブ!スクールアイドルフェスティバル IM
+[[song]]
+title = "New Romantic Sailors"
+artist = "Guilty Kiss"
+# version = ""
+project = "ラブライブ！スクールアイドルフェスティバル"
+bpm = 155.00
+category = ["ゲーム", "キャラソン", "イメージソング"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["ラブライブ！", "サンシャイン!!", "サンダースネイク"]
+# note = ""
+source = "rekordbox / new.txt #12"
+
+# 13 · TV セイクリッドセブン OP 1
+[[song]]
+title = "stone cold"
+artist = "FictionJunction"
+# version = ""
+project = "セイクリッドセブン"
+bpm = 145.00
+category = ["アニメ", "OP"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["振りコピ"]
+# note = ""
+source = "rekordbox / new.txt #13"
+
+# 14 · GM ひぐらしのなく頃に粋 OP
+[[song]]
+title = "コンプレックス・イマージュ"
+artist = "彩音"
+# version = ""
+project = "ひぐらしのなく頃に粋"
+bpm = 137.00
+category = ["ゲーム", "OP"]
+style = ["ヲタ芸"]
+# standard = []
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #14"
+
+# 15 · GM THE iDOLM@STER IM
+[[song]]
+title = "relations"
+artist = "星井美希・如月千早"
+version = "M@STER VERSION"
+project = "アイドルマスター"
+bpm = 142.00
+category = ["ゲーム", "キャラソン", "イメージソング"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["アイマス"]
+# note = ""
+source = "rekordbox / new.txt #15"
+
+# 16 · GM 恋愛家庭教師ルルミ★Coordinate! TM
+[[song]]
+title = "miracle luminous"
+artist = "fripSide(南條愛乃)"
+# version = ""
+project = "恋愛家庭教師ルルミ★Coordinate!"
+bpm = 144.00
+category = ["ゲーム", "エロゲ", "主題歌"]
+style = ["ヲタ芸"]
+# standard = []
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #16"
+
+# 17 · WA ぷちます!-プチ・アイドルマスター- IM
+[[song]]
+title = "choco fondue"
+artist = "如月千早 & ちひゃー(CV.今井麻美)"
+# version = ""
+project = "ぷちます！-プチ・アイドルマスター-"
+bpm = 140.00
+category = ["アニメ", "キャラソン", "イメージソング"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["アイマス"]
+# note = ""
+source = "rekordbox / new.txt #17"
+
+# 18 · 同人音楽
+[[song]]
+title = "Code:501"
+artist = "邪王 feat.月乃"
+# version = ""
+# project = ""
+bpm = 145.00
+category = ["同人"]
+style = ["ヲタ芸"]
+# standard = []
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #18"
+
+# 19 · 企划及类别为补录建议
+[[song]]
+title = "Star Divine"
+artist = "スタァライト九九組"
+# version = ""
+project = "少女☆歌劇 レヴュースタァライト"
+bpm = 160.00
+category = ["キャラソン"]
+style = ["ヲタ芸", "特殊打ち"]
+standard = ["ヲタ芸", "特殊打ち"]
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #19"
+
+# 20 · TV ハヤテのごとく! CAN'T TAKE MY EYES OFF YOU IN
+[[song]]
+title = "僕ら、駆け行く空へ"
+artist = "水蓮寺ルカ starring 山崎はるか"
+# version = ""
+project = "ハヤテのごとく！ CAN'T TAKE MY EYES OFF YOU"
+bpm = 158.00
+category = ["アニメ", "キャラソン", "挿入歌"]
+style = ["ヲタ芸"]
+# standard = []
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #20"
+
+# 21 · GM ミリオンライブ! シアターデイズ IN
+[[song]]
+title = "Blue Symphony"
+artist = "如月千早(CV 今井麻美)、北沢志保(CV 雨宮天)、田中琴葉(CV 種田梨沙)、所恵美(CV 藤井ゆきよ)"
+# version = ""
+project = "アイドルマスター ミリオンライブ！ シアターデイズ"
+bpm = 140.00
+category = ["ゲーム", "キャラソン", "挿入歌"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["アイマス", "ミリマス"]
+# note = ""
+source = "rekordbox / new.txt #21"
+
+# 22 · GM ミリオンライブ! シアターデイズ IN
+[[song]]
+title = "FAKE SELF×TRUE SELF"
+artist = "星井美希(CV.長谷川明子)"
+# version = ""
+project = "アイドルマスター ミリオンライブ！ シアターデイズ"
+bpm = 138.00
+category = ["ゲーム", "キャラソン", "挿入歌"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["アイマス", "ミリマス"]
+# note = ""
+source = "rekordbox / new.txt #22"
+
+# 23 · GM ミリオンライブ! シアターデイズ IN
+[[song]]
+title = "Persona Voice"
+artist = "二階堂千鶴(CV.野村香菜子)×萩原雪歩(CV.浅倉杏美)"
+# version = ""
+project = "アイドルマスター ミリオンライブ！ シアターデイズ"
+bpm = 138.00
+category = ["ゲーム", "キャラソン", "挿入歌"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["アイマス", "ミリマス"]
+# note = ""
+source = "rekordbox / new.txt #23"
+
+# 24 · TV THE iDOLM@STER IN
+[[song]]
+title = "Day of the future"
+artist = "星井美希"
+# version = ""
+project = "アイドルマスター"
+bpm = 158.00
+category = ["アニメ", "キャラソン", "挿入歌"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["アイマス"]
+# note = ""
+source = "rekordbox / new.txt #24"
+
+# 25 · TV 涼宮ハルヒの憂鬱 IM
+[[song]]
+title = "雪、無音、窓辺にて。"
+artist = "長門有希 (C.V.茅原実里)"
+# version = ""
+project = "涼宮ハルヒの憂鬱"
+bpm = 140.00
+category = ["アニメ", "キャラソン", "イメージソング"]
+style = ["ヲタ芸"]
+# standard = []
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #25"
+
+# 26 · 企划及类别为补录建议
+[[song]]
+title = "sister's noise"
+artist = "fripSide"
+# version = ""
+project = "とある科学の超電磁砲S"
+bpm = 144.00
+category = ["アニメ", "OP"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["とあるシリーズ"]
+# note = ""
+source = "rekordbox / new.txt #26"
+
+# 27 · 企划及类别为补录建议
+[[song]]
+title = "black bullet"
+artist = "fripSide"
+# version = ""
+project = "ブラック・ブレット"
+bpm = 155.00
+category = ["アニメ", "OP"]
+style = ["ヲタ芸"]
+# standard = []
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #27"
+
+# 28 · 企划及类别为补录建议
+[[song]]
+title = "eternal reality"
+artist = "fripSide"
+# version = ""
+project = "とある科学の超電磁砲S"
+bpm = 145.00
+category = ["アニメ", "OP"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["とあるシリーズ"]
+# note = ""
+source = "rekordbox / new.txt #28"
+
+# 29 · 企划及类别为补录建议
+[[song]]
+title = "GALAXY HidE and SeeK"
+artist = "AZALEA"
+# version = ""
+project = "ラブライブ！サンシャイン!!"
+bpm = 141.00
+category = ["キャラソン"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["ラブライブ！", "サンシャイン!!"]
+# note = ""
+source = "rekordbox / new.txt #29"
+
+# 30 · GM THE IDOLM@STER2 IM
+[[song]]
+title = "Little Match Girl"
+artist = "如月千早,萩原雪歩"
+version = "M@STER VERSION"
+project = "アイドルマスター2"
+bpm = 135.00
+category = ["ゲーム", "キャラソン", "イメージソング"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["アイマス"]
+# note = ""
+source = "rekordbox / new.txt #30"
+
+# 31 · GM アイドルマスター シャイニーカラーズ IN
+[[song]]
+title = "SOS"
+artist = "黛冬優子 (CV.幸村恵理)"
+# version = ""
+project = "アイドルマスター シャイニーカラーズ"
+bpm = 135.99
+category = ["ゲーム", "キャラソン", "挿入歌"]
+style = ["関東打ち"]
+standard = ["関東打ち"]
+tags = ["アイマス", "シャニマス"]
+# note = ""
+source = "rekordbox / new.txt #31"
+
+# 32 · GM シンデレラガールズ スターライトステージ IN
+[[song]]
+title = "ススメ☆オトメ 〜jewel parade〜"
+artist = "渋谷凛、高垣楓、神崎蘭子、多田李衣菜、新田美波"
+# version = ""
+project = "アイドルマスター シンデレラガールズ スターライトステージ"
+bpm = 130.00
+category = ["ゲーム", "キャラソン", "挿入歌"]
+style = ["ヲタ芸", "関東打ち"]
+# standard = []
+tags = ["アイマス", "デレマス"]
+# note = ""
+source = "rekordbox / new.txt #32"
+
+# 33 · GM ミリオンライブ! シアターデイズ IN
+[[song]]
+title = "花ざかりWeekend✿"
+artist = "4Luxury"
+# version = ""
+project = "アイドルマスター ミリオンライブ！ シアターデイズ"
+bpm = 137.00
+category = ["ゲーム", "キャラソン", "挿入歌"]
+style = ["ヲタ芸", "関東打ち"]
+# standard = []
+tags = ["アイマス", "ミリマス"]
+# note = ""
+source = "rekordbox / new.txt #33"
+
+# 34 · GM ミリオンライブ! シアターデイズ IN
+[[song]]
+title = "瑠璃色金魚と花菖蒲"
+artist = "白石紬(CV.南早紀)"
+# version = ""
+project = "アイドルマスター ミリオンライブ！ シアターデイズ"
+bpm = 142.04
+category = ["ゲーム", "キャラソン", "挿入歌"]
+style = ["ヲタ芸", "関東打ち"]
+standard = ["ヲタ芸", "関東打ち"]
+tags = ["アイマス", "ミリマス"]
+# note = ""
+source = "rekordbox / new.txt #34"
+
+# 35 · GE 一般曲 GE
+[[song]]
+title = "late in autumn"
+artist = "fripSide"
+# version = ""
+# project = ""
+bpm = 130.00
+category = ["一般曲"]
+style = ["ヲタ芸"]
+# standard = []
+# tags = []
+# note = ""
+source = "rekordbox / new.txt #35"
+
+# 36 · OVA とある科学の超電磁砲 OP
+[[song]]
+title = "future gazer"
+artist = "fripSide"
+# version = ""
+project = "とある科学の超電磁砲"
+bpm = 138.00
+category = ["アニメ", "OP"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["とあるシリーズ", "OVA"]
+# note = ""
+source = "rekordbox / new.txt #36"
+
+# 37 · TV とある科学の超電磁砲 OP 2
+[[song]]
+title = "LEVEL5-judgelight-"
+artist = "fripSide"
+# version = ""
+project = "とある科学の超電磁砲"
+bpm = 139.50
+category = ["アニメ", "OP"]
+style = ["ヲタ芸"]
+# standard = []
+tags = ["とあるシリーズ"]
+# note = ""
+source = "rekordbox / new.txt #37"
